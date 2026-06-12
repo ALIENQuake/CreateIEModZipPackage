@@ -23,7 +23,7 @@
     "@actions/exec": "^3.0.0"
   },
   "devDependencies": {
-    "esbuild": "^0.27.4",
+    "esbuild": "^0.28.1",
     "run-script-os": "^1.1.6"
   }
 }
